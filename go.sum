@@ -1,0 +1,4 @@
+github.com/TrainedTrex/goku v0.1.0 h1:/ZaP3v+hEr1L+D9V6jN8h+pg/omyIGuYiXqwFjBAgvQ=
+github.com/TrainedTrex/goku v0.1.0/go.mod h1:BI8pj5Pwx2wwbxT8lIJazZIrN+8BDJPpQ35qYSy2O4Q=
+golang.org/x/exp v0.0.0-20250106191152-7588d65b2ba8 h1:yqrTHse8TCMW1M1ZCP+VAR/l0kKxwaAIqN/il7x4voA=
+golang.org/x/exp v0.0.0-20250106191152-7588d65b2ba8/go.mod h1:tujkw807nyEEAamNbDrEGzRav+ilXA7PCRAd6xsmwiU=
