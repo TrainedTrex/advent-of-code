@@ -1,6 +1,6 @@
 module advent-of-code
 
-go 1.24.3
+go 1.27.4
 
 require github.com/TrainedTrex/goku v0.1.0
 
