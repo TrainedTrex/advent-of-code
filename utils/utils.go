@@ -15,6 +15,11 @@ func ReadString(path string) string {
 	return strings.TrimSpace(string(data))
 }
 
+// ReadLines reads path and splits it into lines (handles \r\n too).
+func ReadLines(path string) []string {
+	return strings.Split(strings.ReplaceAll(ReadString(path), "\r\n", "\n"), "\n")
+}
+
 // ReadInts reads whitespace-separated integers from path.
 func ReadInts(path string) []int {
 	data, err := os.ReadFile(path)
